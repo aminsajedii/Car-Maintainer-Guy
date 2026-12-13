@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="{{lang}}" dir="{{dir}}" data-lang="{{lang}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <link rel="canonical" href="{{url}}">
+{{alternates}}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="CarMaintainerGuy">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:url" content="{{url}}">
+  <meta property="og:locale" content="{{ogLocale}}">
+  <meta property="og:image" content="{{site}}og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="{{base}}favicon.svg" type="image/svg+xml">
+  <script type="application/ld+json">{{jsonLd}}</script>
+  <script>
+    (function () {
+      var saved;
+      try { saved = localStorage.getItem('cmg:theme'); } catch (e) {}
+      document.documentElement.dataset.theme = saved === 'light' || saved === 'dark' ? saved
+        : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    })();
+  </script>
+{{fonts}}
+  <link rel="stylesheet" href="{{base}}css/styles.css">
+  <link rel="modulepreload" href="{{base}}js/app.js">
+</head>
+<body data-step="0">
+  <header class="top">
+    <a class="logo" href="./">{{logo}}</a>
+    <div class="tools">
+      <select id="lang" aria-label="{{language}}"></select>
+      <button type="button" id="theme"></button>
+    </div>
+    <nav id="steps" hidden></nav>
+  </header>
+  <main id="app" tabindex="-1">
+    <h1>{{heroTitle}}</h1>
+    <p class="lead">{{heroLead}}</p>
+  </main>
+  <section id="guide">
+{{guide}}
+  </section>
+  <footer>{{footer}}</footer>
+  <noscript><p class="hint">JavaScript is required for the planner.</p></noscript>
+  <script type="module" src="{{base}}js/app.js"></script>
+</body>
+</html>

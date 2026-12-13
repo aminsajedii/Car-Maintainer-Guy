@@ -1,0 +1,12 @@
+{
+  "name": "car-maintainer-guy",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-site.mjs",
+    "start": "node scripts/build-site.mjs && node server.mjs",
+    "test": "node --test",
+    "docs": "node scripts/build-docs.mjs"
+  }
+}
