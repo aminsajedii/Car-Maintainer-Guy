@@ -35,7 +35,7 @@ ${SYMPTOMS.map((s) => `| ${en.symptoms[s.id][0]} | ${en.levels[s.level]} | ${en.
 
 ## Cars (${BRANDS.reduce((n, b) => n + b.models.length, 0)} models)
 
-This is not every car in the world. It covers the Iranian market and the main global makes, and offers "not listed" for the rest.
+This is not every car in the world. It covers the main global makes, and offers "not listed" for the rest.
 Per-model specs (timing, gearbox) are unverified defaults that the user can change.
 
 ${BRANDS.map((b) => `**${en.brands[b.id]}:** ${b.models.map((m) => m.name).join(', ')}`).join('\n\n')}

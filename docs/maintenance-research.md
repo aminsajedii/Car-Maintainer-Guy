@@ -155,7 +155,6 @@ Engine oil, oil filter and timing belt intervals depend on the vehicle group:
 
 | Group | Oil (type unknown) | Timing belt |
 |---|---|---|
-| Iranian-built | 5,000 km | 60,000 km / 48 months |
 | Chinese / locally assembled | 5,000 km | 60,000 km / 48 months |
 | Japanese / Korean | 7,000 km | 90,000 km / 72 months |
 | European | 8,000 km | 90,000 km / 60 months |
@@ -197,26 +196,16 @@ Engine oil, oil filter and timing belt intervals depend on the vehicle group:
 | Has the steering become heavy or loose? | Get it seen soon | Power steering, tyre pressure, steering rack |
 | Weak air conditioning or a musty smell? | Keep an eye on it | Cabin filter, low gas, condenser |
 
-## Cars (295 models)
+## Cars (213 models)
 
-This is not every car in the world. It covers the Iranian market and the main global makes, and offers "not listed" for the rest.
+This is not every car in the world. It covers the main global makes, and offers "not listed" for the rest.
 Per-model specs (timing, gearbox) are unverified defaults that the user can change.
 
-**Iran Khodro:** Samand LX (XU7), Samand Soren (XU7), Samand EF7, Samand EF7 CNG, Soren Plus, Soren Plus CNG, Dena (EF7), Dena Plus, Dena Plus Turbo, Dena Plus Turbo Automatic, Runna, Runna Plus, Tara Manual, Tara Automatic, Rira, Arisun, Arisun 2, Haima S5, Haima S7, Haima 8S, Haima 7X
+**Peugeot:** 108, 208, 2008, 301, 308, 3008, 408, 508, 5008, Partner / Rifter
 
-**Peugeot (Iran):** 405 GLX, 405 SLX, Pars, Pars CNG, 206 Type 2, 206 Type 3, 206 Type 5, 206 SD, 207 Manual, 207 Automatic, 301, 2008, 508, RD
+**Renault / Dacia:** Logan, Sandero, Sandero Stepway Automatic, Megane, Captur, Koleos, Duster, Clio, Symbol, Dacia Jogger
 
-**Saipa:** Pride 131, Pride 132, Pride 111, Pride 141 / Saba / Nasim, Pride 151 Pickup, Pride CNG, Tiba, Tiba 2, Saina, Saina S, Quick, Quick R / S, Quick Automatic, Shahin, Shahin Automatic, Atlas, Sahand, Aria, Zamyad Pickup (Nissan Z24), Changan CS35, Rich
-
-**Renault / Dacia:** Tondar 90 / Logan (L90), Sandero, Sandero Stepway Automatic, Megane, Captur, Koleos, Duster, Clio, Symbol, Dacia Jogger
-
-**MVM / Fownix / Chery:** MVM 110, MVM 315, MVM 530, MVM X22, MVM X22 Pro, MVM X33, MVM X55, MVM X55 Pro / X5, MVM X77, Arrizo 5, Arrizo 6, Arrizo 8, Tiggo 5, Tiggo 7 / 7 Pro, Tiggo 8 / 8 Pro, Fownix FX, Fownix Tiggo 7 Pro Max, Xtrim VX
-
-**Kerman Motor (KMC / JAC):** JAC J4, JAC J5, JAC S3, JAC S5, KMC J7, KMC A5, KMC K7, KMC SR3, KMC SR6, KMC X5, KMC Eagle, KMC T8, KMC T9, KMC EJ7
-
-**Bahman Motor:** Fidelity Prime, Fidelity Prestige, Fidelity Elite, Dignity Prime, Dignity Prestige, Respect 2, Inroads / Cheval 6 Hybrid, Cara (pickup), Haval H2, Haval H6, Haval H9
-
-**Other Chinese brands:** Lifan X50, Lifan X60, Lifan 620, Lifan 820, Brilliance H220, Brilliance H320 / H330, Dongfeng H30 Cross, Souba M4, Lamari Eama, Besturn B30, BAIC X25, BAIC X55, Changan CS55, Geely Coolray, Geely Emgrand, MG ZS, MG 5, BYD Atto 3, BYD Song Plus DM-i, BYD Seal
+**Other Chinese brands:** Chery Arrizo 5, Chery Arrizo 6, Chery Tiggo 4, Chery Tiggo 7 / 7 Pro, Chery Tiggo 8 / 8 Pro, Haval H2, Haval H6, Haval H9, JAC S3, Lifan X50, Lifan X60, Lifan 620, Lifan 820, Brilliance H220, Brilliance H320 / H330, Dongfeng H30 Cross, Besturn B30, BAIC X25, BAIC X55, Changan CS55, Geely Coolray, Geely Emgrand, MG ZS, MG 5, BYD Atto 3, BYD Song Plus DM-i, BYD Seal
 
 **Toyota:** Yaris, Corolla (2009 on), Corolla Hybrid, Camry 4cyl (2002 on), Camry Hybrid, Prius, C-HR, RAV4, RAV4 Hybrid, Highlander, 4Runner, Land Cruiser, Prado, Hilux, Tacoma, Hiace
 

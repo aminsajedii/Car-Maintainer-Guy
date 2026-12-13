@@ -9,7 +9,7 @@ const THEME_STORE = 'cmg:theme';
 // سقف و گام نوار کیلومترشمار در هر واحد
 const SLIDER = { km: { max: 500000, step: 1000, nudge: 500 }, mi: { max: 300000, step: 500, nudge: 500 } };
 // نام مدل این گروه‌ها خودش برند را دارد
-const MODEL_ONLY = new Set(['mvm', 'kmc', 'bahman', 'cn-other', 'skoda-seat', 'euro-other', 'american']);
+const MODEL_ONLY = new Set(['cn-other', 'skoda-seat', 'euro-other', 'american']);
 const app = document.getElementById('app');
 
 const storage = {
@@ -33,6 +33,13 @@ function load() {
   }
 }
 let state = load();
+// انتخاب ذخیره‌شده‌ای که دیگر در فهرست نیست پاک می‌شود
+{
+  const { brand, model } = state.car;
+  const known = BRANDS.find((b) => b.id === brand);
+  const missing = brand && brand !== 'other' && (!known || (model && model !== 'other' && !known.models.some((m) => m.name === model)));
+  if (missing) state = blank();
+}
 const save = () => storage.set(STORE, JSON.stringify(state));
 
 /* ---------- زبان ---------- */

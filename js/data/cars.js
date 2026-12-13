@@ -3,7 +3,6 @@
 // Model names are the stable ids; localized names live in js/i18n/.
 
 export const PROFILES = {
-  iran: { label: 'Iranian-built', oil: { mineral: 4000, semi: 5000, synthetic: 7000, unknown: 5000 }, beltKm: 60000, beltMonths: 48 },
   china: { label: 'Chinese / locally assembled', oil: { mineral: 4000, semi: 5000, synthetic: 7000, unknown: 5000 }, beltKm: 60000, beltMonths: 48 },
   asia: { label: 'Japanese / Korean', oil: { mineral: 5000, semi: 7000, synthetic: 10000, unknown: 7000 }, beltKm: 90000, beltMonths: 72 },
   euro: { label: 'European', oil: { mineral: 5000, semi: 7000, synthetic: 10000, unknown: 8000 }, beltKm: 90000, beltMonths: 60 },
@@ -18,35 +17,15 @@ const m = (spec) => {
 const brand = (id, profile, models) => ({ id, profile, models: models.map(m) });
 
 export const BRANDS = [
-  brand('ikco', 'iran', [
-    'Samand LX (XU7)|belt', 'Samand Soren (XU7)|belt', 'Samand EF7|belt', 'Samand EF7 CNG|belt||cng', 'Soren Plus|belt', 'Soren Plus CNG|belt||cng',
-    'Dena (EF7)|belt', 'Dena Plus|belt', 'Dena Plus Turbo|belt', 'Dena Plus Turbo Automatic|belt|auto', 'Runna|belt', 'Runna Plus|belt',
-    'Tara Manual|belt', 'Tara Automatic|belt|auto', 'Rira||auto', 'Arisun|belt||cng|rwd', 'Arisun 2|belt||cng|rwd', 'Haima S5|unknown|cvt', 'Haima S7|unknown|auto', 'Haima 8S|unknown|dct', 'Haima 7X|unknown|dct',
-  ]),
-  brand('peugeot', 'iran', [
-    '405 GLX|belt', '405 SLX|belt', 'Pars|belt', 'Pars CNG|belt||cng', '206 Type 2|belt', '206 Type 3|belt', '206 Type 5|belt', '206 SD|belt',
-    '207 Manual|belt', '207 Automatic|belt|auto', '301|belt|auto', '2008|unknown|auto', '508|unknown|auto', 'RD|unknown||petrol|rwd',
-  ]),
-  brand('saipa', 'iran', [
-    'Pride 131|belt', 'Pride 132|belt', 'Pride 111|belt', 'Pride 141 / Saba / Nasim|belt', 'Pride 151 Pickup|belt', 'Pride CNG|belt||cng',
-    'Tiba|belt', 'Tiba 2|belt', 'Saina|belt', 'Saina S|belt', 'Quick|belt', 'Quick R / S|belt', 'Quick Automatic|belt|cvt',
-    'Shahin|unknown', 'Shahin Automatic|unknown|cvt', 'Atlas|belt', 'Sahand|belt', 'Aria||dct', 'Zamyad Pickup (Nissan Z24)|||cng|rwd', 'Changan CS35|unknown|auto', 'Rich|||petrol|4wd',
+  brand('peugeot', 'euro', [
+    '108', '208', '2008', '301||auto', '308', '3008||auto', '408||auto', '508||auto', '5008||auto', 'Partner / Rifter|||diesel',
   ]),
   brand('renault', 'euro', [
-    'Tondar 90 / Logan (L90)|belt', 'Sandero|belt', 'Sandero Stepway Automatic|belt|auto', 'Megane|belt', 'Captur||dct', 'Koleos||cvt', 'Duster|||petrol|4wd', 'Clio|', 'Symbol|belt', 'Dacia Jogger|',
-  ]),
-  brand('mvm', 'china', [
-    'MVM 110', 'MVM 315', 'MVM 530', 'MVM X22', 'MVM X22 Pro', 'MVM X33', 'MVM X55||cvt', 'MVM X55 Pro / X5||cvt', 'MVM X77||dct', 'Arrizo 5||cvt', 'Arrizo 6||cvt', 'Arrizo 8||dct',
-    'Tiggo 5||cvt', 'Tiggo 7 / 7 Pro||cvt', 'Tiggo 8 / 8 Pro||dct', 'Fownix FX||cvt', 'Fownix Tiggo 7 Pro Max||dct', 'Xtrim VX|unknown|dct|petrol|4wd',
-  ]),
-  brand('kmc', 'china', [
-    'JAC J4', 'JAC J5', 'JAC S3||cvt', 'JAC S5||dct', 'KMC J7||cvt', 'KMC A5||cvt', 'KMC K7||dct', 'KMC SR3', 'KMC SR6', 'KMC X5||dct', 'KMC Eagle||dct', 'KMC T8|||petrol|4wd', 'KMC T9||auto|petrol|4wd', 'KMC EJ7||auto|ev',
-  ]),
-  brand('bahman', 'china', [
-    'Fidelity Prime||dct', 'Fidelity Prestige||dct', 'Fidelity Elite||dct', 'Dignity Prime||cvt', 'Dignity Prestige||cvt', 'Respect 2||cvt', 'Inroads / Cheval 6 Hybrid||auto|hybrid', 'Cara (pickup)|||petrol|rwd', 'Haval H2||dct', 'Haval H6||dct', 'Haval H9||auto|petrol|4wd',
+    'Logan|belt', 'Sandero|belt', 'Sandero Stepway Automatic|belt|auto', 'Megane|belt', 'Captur||dct', 'Koleos||cvt', 'Duster|||petrol|4wd', 'Clio|', 'Symbol|belt', 'Dacia Jogger|',
   ]),
   brand('cn-other', 'china', [
-    'Lifan X50', 'Lifan X60', 'Lifan 620', 'Lifan 820', 'Brilliance H220', 'Brilliance H320 / H330', 'Dongfeng H30 Cross||auto', 'Souba M4', 'Lamari Eama||auto', 'Besturn B30||auto', 'BAIC X25', 'BAIC X55||dct', 'Changan CS55||dct', 'Geely Coolray||dct', 'Geely Emgrand', 'MG ZS', 'MG 5', 'BYD Atto 3||auto|ev', 'BYD Song Plus DM-i||auto|hybrid', 'BYD Seal||auto|ev|rwd',
+    'Chery Arrizo 5||cvt', 'Chery Arrizo 6||cvt', 'Chery Tiggo 4||cvt', 'Chery Tiggo 7 / 7 Pro||cvt', 'Chery Tiggo 8 / 8 Pro||dct', 'Haval H2||dct', 'Haval H6||dct', 'Haval H9||auto|petrol|4wd', 'JAC S3||cvt',
+    'Lifan X50', 'Lifan X60', 'Lifan 620', 'Lifan 820', 'Brilliance H220', 'Brilliance H320 / H330', 'Dongfeng H30 Cross||auto', 'Besturn B30||auto', 'BAIC X25', 'BAIC X55||dct', 'Changan CS55||dct', 'Geely Coolray||dct', 'Geely Emgrand', 'MG ZS', 'MG 5', 'BYD Atto 3||auto|ev', 'BYD Song Plus DM-i||auto|hybrid', 'BYD Seal||auto|ev|rwd',
   ]),
   brand('toyota', 'asia', [
     'Yaris|chain', 'Corolla (2009 on)|chain|cvt', 'Corolla Hybrid|chain|cvt|hybrid', 'Camry 4cyl (2002 on)|chain|auto', 'Camry Hybrid|chain|cvt|hybrid', 'Prius|chain|cvt|hybrid', 'C-HR|chain|cvt', 'RAV4|chain|auto', 'RAV4 Hybrid|chain|cvt|hybrid|4wd', 'Highlander|chain|auto', '4Runner|unknown|auto|petrol|4wd', 'Land Cruiser|unknown|auto|petrol|4wd', 'Prado|unknown|auto|petrol|4wd', 'Hilux|unknown||diesel|4wd', 'Tacoma|chain|auto|petrol|4wd', 'Hiace|||diesel|rwd',

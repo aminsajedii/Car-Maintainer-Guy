@@ -10,7 +10,7 @@ import { SYMPTOMS, LEVELS } from '../js/data/symptoms.js';
 import { LANGS, DEFAULT_LANG } from '../js/i18n/index.js';
 import { tasksFor, questionsFor, evaluate, buildPlan, timeline, plainNames } from '../js/engine.js';
 
-const car = (over = {}) => ({ odo: 85000, fuel: 'petrol', gearbox: 'manual', timing: 'belt', drive: 'fwd', oil: 'unknown', profile: 'iran', severe: false, ...over });
+const car = (over = {}) => ({ odo: 85000, fuel: 'petrol', gearbox: 'manual', timing: 'belt', drive: 'fwd', oil: 'unknown', profile: 'china', severe: false, ...over });
 const find = (v, id) => tasksFor(v).find((t) => t.id === id);
 
 test('data is consistent', () => {
