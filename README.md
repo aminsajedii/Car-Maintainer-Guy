@@ -26,3 +26,4 @@ npm run docs   # builds docs/maintenance-research.md
 
 The build writes one page per language with title, description, canonical, hreflang, Open Graph and JSON-LD,
 plus `sitemap.xml`. Put extra root files (for example a Search Console verification file) in `public/`.
+
